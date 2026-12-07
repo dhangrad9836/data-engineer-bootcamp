@@ -1,0 +1,22 @@
+# generated practice data
+data/
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets and local config
+.env
+.env.local
+
+# power bi
+*.pbix
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
